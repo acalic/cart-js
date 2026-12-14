@@ -20,15 +20,15 @@
     "exports-loader": "^3.0.0",
     "file-loader": "^6.2.0",
     "html-webpack-plugin": "^5.3.1",
-    "node-sass": "^6.0.0",
+    "node-sass": "^9.0.0",
     "path": "^0.12.7",
     "postcss-loader": "^5.3.0",
-    "sass-loader": "^12.0.0",
+    "sass-loader": "^17.1.1",
     "style-loader": "^2.0.0",
     "url-loader": "^4.1.1",
     "webpack": "^5.38.1",
     "webpack-cli": "^4.7.0",
-    "webpack-dev-server": "^3.11.2"
+    "webpack-dev-server": "^5.2.6"
   },
   "dependencies": {
     "bootstrap": "^4.3.1",
